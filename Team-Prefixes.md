@@ -8,4 +8,5 @@ This makes it easier for all members to identify Pull Requests and branches mean
 | COW            | Cards of the Wild | dev-cow-new-feature | COW - New Feature          |
 | RNO            | Running Rhino     | dev-rno-new-feature | RNO - New Feature          |
 | COS            | Clash of Species  | dev-cos-new-feature | COS - New Feature          |
+| DEM            | Don't Eat Me      | dev-dem-new-feature | DEM - New Feature          |
 | ???            | New Game          | todo                | todo                       |
