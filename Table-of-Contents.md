@@ -1,0 +1,15 @@
+* [Code Style Guide: C#](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-monodevelop)
+ * [Indentation Settings](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#indentation-settings)
+ * [Editor Configuration: Monodevelop](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-monodevelop)
+ * [Editor Configuration: Visual Studio](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-visual-studio)
+* [Code Style Guide: Java](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-Java)
+ * [Indentation Settings](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-Java#indentation-settings)
+ * [Editor configuration: IntelliJ](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-Java#editor-configuration-intellij)
+* [Team Prefixes](https://github.com/worldofbalance/wiki/wiki/Team-Prefixes)
+* [Git Branch Conventions](https://github.com/worldofbalance/wiki/wiki/Git-branch-conventions)
+ * [development](https://github.com/worldofbalance/wiki/wiki/Git-branch-conventions#development)
+ * [master](https://github.com/worldofbalance/wiki/wiki/Git-branch-conventions#master)
+* [Unity editor settings](https://github.com/worldofbalance/wiki/wiki/Unity-editor-settings)
+ * [Visible meta files](https://github.com/worldofbalance/wiki/wiki/Unity-editor-settings#visible-meta-files)
+
+
