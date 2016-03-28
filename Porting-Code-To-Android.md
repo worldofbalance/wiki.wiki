@@ -73,7 +73,7 @@ Android Native is a set of nice and clean Android library that you can easily ca
 We will definitely need something like this (if someone finds better free plugin, that would be great), because we need to monitor connectivity and act accordingly. When no internet connection to display messages, get data from local database, if we need to post data, we should keep data locally and try to post when connection is established again… 
 
 Thanks to Rupal for pointed out some of the very useful links, so please take a look.
-* All topics under the Mobile developer checklist: [MobileDeveloperChecklist](http://docs.unity3d.com/Manual/MobileDeveloperChecklist.html )
+* All topics under the Mobile developer checklist: [MobileDeveloperChecklist](http://docs.unity3d.com/Manual/MobileDeveloperChecklist.html)
 * Reducing the file size: [ReducingFilesize](http://docs.unity3d.com/Manual/ReducingFilesize.html)
 
 For testing .apk on various devices I would recommend installing emulator:
