@@ -9,4 +9,4 @@ This makes it easier for all members to identify Pull Requests and branches mean
 | RNO            | Running Rhino     | dev-rno-new-feature | RNO - New Feature          |
 | COS            | Clash of Species  | dev-cos-new-feature | COS - New Feature          |
 | DEM            | Don't Eat Me      | dev-dem-new-feature | DEM - New Feature          |
-| ASD            | A Sea Divided     | dev-asd-new-feature | ASD - New Feature          |
+| SDV            | A Sea Divided     | dev-sdv-new-feature | SDV - New Feature          |
