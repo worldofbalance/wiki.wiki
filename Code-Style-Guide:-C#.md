@@ -8,6 +8,7 @@ https://msdn.microsoft.com/en-us/library/ff926074.aspx
 ## Editor configuration: MonoDevelop
 
 This is what your configuration should look like if you're using MonoDevelop
+On Mac, MonoDevelop-Unity > Preferences. Or type `command+,`
 
 ![MonoDevelop indentation configuration](http://i.imgur.com/QZ2coLo.png)
 
