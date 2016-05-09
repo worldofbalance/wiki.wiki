@@ -1,20 +1,20 @@
 ## Table of Contents
 1. [introduction](https://github.com/worldofbalance/wiki/wiki/1.-introduction)
-  1. Game Overview
-  2. Software Architecture
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/1.-introduction#project-overview)
+  2. [Software Architecture](https://github.com/worldofbalance/wiki/wiki/1.-introduction#software-architecture)
 2. [Teams and roles](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles)
-  1. Team Prefixes
-  2. Integration Team
-  3. Database team
-  4. Server Team
-  5. Database Team
-  6. Client Team
-  7. Server Team
+  1. [Team Prefixes](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#team-prefixes)
+  2. [Integration Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#integration-team)
+  3. [Database team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#database-team)
+  4. [Server Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#server-team)
+  5. [Database Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#database-team)
+  6. [Client Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#client-team)
+  7. [Server Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#server-team)
 3. [Installation](https://github.com/worldofbalance/wiki/wiki/3.-installation)
-  1. Repositories
-  2. Required tools and software
-  3. Client Setup
-  4. Server Setup
+  1. [Github Repositories](https://github.com/worldofbalance/wiki/wiki/3.-Installation#repositories)
+  2. [Required tools and software](https://github.com/worldofbalance/wiki/wiki/3.-Installation#required-tools-and-software)
+  3. [Client Setup](https://github.com/worldofbalance/wiki/wiki/3.-Installation#client-setup)
+  4. [Server Setup]((https://github.com/worldofbalance/wiki/wiki/3.-Installation#server-setup))
 4. [Code Style Guides & Editor Settings](https://github.com/worldofbalance/wiki/wiki/4.-Code-Styles-&-Editor-Settings)
   1. [Code Style Guide: C#](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-monodevelop)
     * [Indentation Settings](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#indentation-settings)
