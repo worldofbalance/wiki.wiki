@@ -14,9 +14,9 @@
   1. [Github Repositories](https://github.com/worldofbalance/wiki/wiki/3.-installation#github-repositories)
   2. [Required tools and software](https://github.com/worldofbalance/wiki/wiki/3.-Installation#required-tools-and-software)
   3. [Client Setup](https://github.com/worldofbalance/wiki/wiki/3.-Installation#client-setup)
-  4. [Server Setup]((https://github.com/worldofbalance/wiki/wiki/3.-Installation#server-setup))
+  4. [Server Setup](https://github.com/worldofbalance/wiki/wiki/3.-Installation#server-setup)
 4. [Code Style Guides & Editor Settings](https://github.com/worldofbalance/wiki/wiki/4.-Code-Styles-&-Editor-Settings)
-  1. [Code Style Guide: C#](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-monodevelop)
+  1. [Code Style Guide: C#](https://github.com/worldofbalance/wiki/wiki/04.-Code-Styles-&-Editor-Settings#c-sharp)
     * [Indentation Settings](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#indentation-settings)
     * [Editor Configuration: Monodevelop](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-monodevelop)
     * [Editor Configuration: Visual Studio](https://github.com/worldofbalance/wiki/wiki/Code-Style-Guide:-C%23#editor-configuration-visual-studio)
@@ -28,25 +28,25 @@
 5. [Git Branch Conventions](https://github.com/worldofbalance/wiki/wiki/5.-Git-Branch-Conventions)
  1. [development](https://github.com/worldofbalance/wiki/wiki/Git-branch-conventions#development)
  2. [master](https://github.com/worldofbalance/wiki/wiki/Git-branch-conventions#master)
- 3. Feature Branches
+ 3. [Feature Branches](https://github.com/worldofbalance/wiki/wiki/05.-Git-Branch-Conventions#feature-branches)
 6. [Porting Code To Android](https://github.com/worldofbalance/wiki/wiki/6.-Porting-to-Android)
-7. Server
-  1. Overview
-  2. Packages
-  3. Architecture
-8. Client
-  1. Overview
-  2. Folder structure
-  3. Architecture
-10. Clash of Species
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
+7. [Server](https://github.com/worldofbalance/wiki/wiki/07.-server)
+  1. [Overview](https://github.com/worldofbalance/wiki/wiki/07.-server#overview)
+  2. [Packages](https://github.com/worldofbalance/wiki/wiki/07.-server#packages)
+  3. [Architecture](https://github.com/worldofbalance/wiki/wiki/07.-server#architecture)
+8. [Client](https://github.com/worldofbalance/wiki/wiki/08.-client)
+  1. [Overview](https://github.com/worldofbalance/wiki/wiki/08-client#overview)
+  2. [Folder structure](https://github.com/worldofbalance/wiki/wiki/08-client#folder-structure)
+  3. [Architecture](https://github.com/worldofbalance/wiki/wiki/08-client#folder-architecture)
+10. [Clash of Species](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#game-overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#game-rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#network-protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#client-class-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#client-class-diagrams)
+  6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#server-class-descriptions)
+  7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#server-class-diagrams)
+  8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#server-deployment-instructions)
 11. Don't Eat Me
   1. Game Overview
   2. Game Rules
