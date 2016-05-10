@@ -38,7 +38,7 @@
   1. [Overview](https://github.com/worldofbalance/wiki/wiki/08-client#overview)
   2. [Folder structure](https://github.com/worldofbalance/wiki/wiki/08-client#folder-structure)
   3. [Architecture](https://github.com/worldofbalance/wiki/wiki/08-client#folder-architecture)
-10. [Clash of Species](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species)
+9. [Clash of Species](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species)
   1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#game-overview)
   2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#game-rules)
   3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#network-protocols)
@@ -47,80 +47,77 @@
   6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#server-class-descriptions)
   7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#server-class-diagrams)
   8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/09.-Clash-Of-Species#server-deployment-instructions)
-11. Don't Eat Me
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
-11. A Sea Divided
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
-11. Lobby
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
-  9. Credit System Explained
-11. Running Rhino
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
-  9. Credit System Explained
-12. Convergence
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
-  9. Credit System Explained
-13. Cards of Wild
-  1. Game Overview
-  2. Game Rules
-  3. Network Protocols
-  4. Client: Class Description
-  5. Client: Class Diagrams
-  6. Server: Class Descriptions
-  7. Server: Class Diagrams
-  8. Deployment instructions
-  9. Credit System Explained
-14. ATN Simulation Engine
-  1. Introduction
-  2. Protocol
-  3. Interface
-  4. Class Diagrams
-  5. Class Descriptions
-15. Database
-  1. Introduction
-  2. Database Deployment
-  3. Database Configuration
-  4. Database Schema
-16. Readme Website
-  1. Introduction
-  2. Deployment
-  3. Folder Structure
-16. Github Setup
-  1. Introduction
-  2. Organization Configuration
-  3. Team Configuration
+10. [Don't Eat Me](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me#game-overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me#game rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me#network protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me#client-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me#client-class-diagrams)
+  6. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/10.-Don't-Eat-Me#server-deployment-instructions)
+11. [A Sea Divided](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#game-overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#game-rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#network-protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#client-class-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#client-class-diagrams)
+  6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#server-class-descriptions)
+  7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#server-class-diagrams)
+  8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/11.-A-Sea-Divided#Deployment-instructions)
+12. [Lobby](https://github.com/worldofbalance/wiki/wiki/12.-Lobby)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#Overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#game-rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#network-protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#client-class-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#client-class-diagrams)
+  6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#server-class-descriptions)
+  7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#server-class-diagrams)
+  8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#Deployment-instructions)
+  9. [Credit System Explained](https://github.com/worldofbalance/wiki/wiki/12.-Lobby#credit-system-explained)
+13. [Running Rhino](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#game-overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#game-rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#network-protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#client-class-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#client-class-diagrams)
+  6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#server-class-descriptions)
+  7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#server-class-diagrams)
+  8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#Deployment-instructions)
+  9. [Credit System Explained](https://github.com/worldofbalance/wiki/wiki/13.-Running-Rhino#credit-system-explained)
+14. [Convergence](https://github.com/worldofbalance/wiki/wiki/14.-Convergence)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#game-overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#game-rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#network-protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#client-class-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#client-class-diagrams)
+  6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#server-class-descriptions)
+  7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#server-class-diagrams)
+  8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/14.-Convergence#Deployment-instructions)
+15. [Cards of Wild](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild)
+  1. [Game Overview](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#game-overview)
+  2. [Game Rules](https://github.com/worldofbalance/wiki/wiki/15.-game-rules)
+  3. [Network Protocols](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#network-protocols)
+  4. [Client: Class Description](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#client-class-description)
+  5. [Client: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#client-class-diagrams)
+  6. [Server: Class Descriptions](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild@client-class-description)
+  7. [Server: Class Diagrams](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#server-class-diagrams)
+  8. [Deployment instructions](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#Deployment-instructions)
+16. [ATN Simulation Engine](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine)
+  1. [Introduction](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#Introduction)
+  2. [Protocol](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#Protocol)
+  3. [Interface](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#Interface)
+  4. [Class Diagrams](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#class-diagrams)
+  5. [Class Descriptions](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#class-descriptions)
+17. [Database](https://github.com/worldofbalance/wiki/wiki/17.-database)
+  1. [Introduction](https://github.com/worldofbalance/wiki/wiki/17.-database#Introduction)
+  2. [Database Deployment](https://github.com/worldofbalance/wiki/wiki/17.-database#database-deployment)
+  3. [Database Configuration](https://github.com/worldofbalance/wiki/wiki/17.-database#database-configuration)
+  4. [Database Schema](https://github.com/worldofbalance/wiki/wiki/17.-database#database-schema)
+18. [Readme Website](https://github.com/worldofbalance/wiki/wiki/18.-Readme-Website)
+  1. [Introduction](https://github.com/worldofbalance/wiki/wiki/18.-Readme-Website#introduction)
+  2. [Deployment](https://github.com/worldofbalance/wiki/wiki/18.-Readme-Website#Deployment)
+  3. [Folder Structure](https://github.com/worldofbalance/wiki/wiki/18.-Readme-Website#folder-structure)
+19. [Github Setup](https://github.com/worldofbalance/wiki/wiki/19.-Github-Setup)
+  1. [Introduction](https://github.com/worldofbalance/wiki/wiki/19.-Github-Setup#introduction)
+  2. [Organization Configuration](https://github.com/worldofbalance/wiki/wiki/19.-Github-Setup#Organization-configuration)
+  3. [Team Configuration](https://github.com/worldofbalance/wiki/wiki/19.-Github-Setup#team-configuration)
+20. [Resources](https://github.com/worldofbalance/wiki/wiki/20.-Resources)
