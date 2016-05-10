@@ -11,7 +11,7 @@
   6. [Client Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#client-team)
   7. [Server Team](https://github.com/worldofbalance/wiki/wiki/2.-Teams-and-roles#server-team)
 3. [Installation](https://github.com/worldofbalance/wiki/wiki/3.-installation)
-  1. [Github Repositories](https://github.com/worldofbalance/wiki/wiki/3.-Installation#repositories)
+  1. [Github Repositories](https://github.com/worldofbalance/wiki/wiki/3.-installation#github-repositories)
   2. [Required tools and software](https://github.com/worldofbalance/wiki/wiki/3.-Installation#required-tools-and-software)
   3. [Client Setup](https://github.com/worldofbalance/wiki/wiki/3.-Installation#client-setup)
   4. [Server Setup]((https://github.com/worldofbalance/wiki/wiki/3.-Installation#server-setup))
