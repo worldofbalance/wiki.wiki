@@ -96,6 +96,7 @@
   3. [Database](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#database)
   4. [Client](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#client)
   5. [How to deploy](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#how-to-deploy)
+  6. [Future Development](https://github.com/worldofbalance/wiki/wiki/15.-Cards-of-Wild#future-development)
 16. [ATN Simulation Engine](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine)
   1. [Introduction](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#Introduction)
   2. [Protocol](https://github.com/worldofbalance/wiki/wiki/16.-Atn-Simulation-Engine#Protocol)
